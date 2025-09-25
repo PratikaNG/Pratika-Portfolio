@@ -1,0 +1,192 @@
+{"skills" : [
+  {
+    "name": "HTML",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+  },
+  {
+    "name": "CSS",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+  },
+  {
+    "name": "JavaScript",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+  },
+  {
+    "name": "Node.js",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+  },
+  {
+    "name": "Express.js",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
+  },
+   {
+    "name": "React.js",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+  },
+  {
+    "name": "Next.js",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+  }
+],
+"otherSkills" : [
+  {
+    "name": "Python",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+  },
+  {
+    "name": "Django",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"
+  },
+  {
+    "name": "SQL",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+  },
+  {
+    "name": "Linux",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"
+  },
+  {
+    "name": "Git",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+  },
+  {
+    "name": "GitHub",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+  },
+  {
+    "name": "Docker",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+  }
+],
+"deployedProjects" : [
+  {
+    "id": 1,
+    "name": "Next JS Auth",
+    "description":"My first Next JS app to learn app routing and authentication using JWT, bcrypt and nodemailer.",
+    "html_url": "https://next-js-jade-ten-27.vercel.app/login",
+    "deployments_url": "https://next-js-jade-ten-27.vercel.app",
+    "image_url": "/images/auth.png"
+  },
+  {
+    "id": 2,
+    "name": "React ToDo with Context-API",
+    "html_url": "https://context-api-todo-liard.vercel.app",
+    "deployments_url": "https://context-api-todo-liard.vercel.app",
+    "description":"Create, Read, Update, Delete todos using React's context api.",
+    "image_url": "/images/todo.png"
+  },
+  {
+    "id": 3,
+    "name": "Next JS with cloudinary",
+    "html_url": "https://next-cloudinary-saas.vercel.app",
+    "deployments_url": "https://next-cloudinary-saas.vercel.app",
+    "description": "Using cloudinary with Next JS and Clerk to upload and view videos which can be later used as a SAAS application. Clerk is Awesome!!",
+    "image_url": "/images/cloudinary-saas.png"
+  },
+  {
+    "id": 4,
+    "name": "Next JS with appwrite",
+    "html_url": "https://nextjs-appwrite-kappa.vercel.app/",
+    "description": "Exploring appwrite with Next JS. Appwrite is great too!",
+    "deployments_url": "https://nextjs-appwrite-kappa.vercel.app/",
+    "image_url": "/images/appwrite.png"
+  }
+],
+"learningProjects" : [
+  {
+    "id": 1,
+    "name": "React practice",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+  },
+  {
+    "id": 2,
+    "name": "React movies",
+    "html_url": "https://github.com/PratikaNG/react-movies",
+    "image_url": "https://img.icons8.com/color/96/popcorn.png"
+  },
+  {
+    "id": 3,
+    "name": "React Drag Drop",
+    "html_url": "https://github.com/PratikaNG/react-drag-drop",
+    "image_url": "https://img.icons8.com/color/96/drag-and-drop.png"
+  },
+  {
+    "id": 4,
+    "name": "React AddDelete Blogs",
+    "html_url": "https://github.com/PratikaNG/react-addDelete-blogs",
+    "image_url": "https://images.pexels.com/photos/8850706/pexels-photo-8850706.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "QR generator",
+    "html_url": "https://github.com/PratikaNG/QRgenerator",
+    "description": "A mini Node JS project to generate QR code.",
+    "image_url": "https://img.icons8.com/ios-filled/100/qr-code.png"
+  },
+  {
+    "id": 6,
+    "name": "Python Practice",
+    "html_url": "https://github.com/PratikaNG/pythonPractice",
+    "description": "basic python projects",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+  },
+  {
+    "id": 7,
+    "name": "HTML CSS JS",
+    "html_url": "https://github.com/PratikaNG/HTML-CSS-JS",
+    "description": null,
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+  },
+  {
+    "id": 8,
+    "name": "Fullstack Revisions",
+    "html_url": "https://github.com/PratikaNG/Fullstack-revisions",
+    "description": null,
+    "image_url": "https://www.rlogical.com/wp-content/uploads/2023/05/why-choose-mern-stack-for-developing-web-apps.webp"
+  },
+  {
+    "id": 9,
+    "name": "First Express Server",
+    "html_url": "https://github.com/PratikaNG/First-Express-Server",
+    "description": "Learning Express",
+    "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
+  },
+  {
+    "id": 10,
+    "name": "EJS Partials",
+    "html_url": "https://github.com/PratikaNG/EJS-Partials",
+    "description": null,
+    "image_url": "https://img.icons8.com/color/96/ejs.png" 
+  }
+],
+"experiences" : [
+  {
+    "role": "Software Engineer",
+    "company": "Pried.in",
+    "date": "Jun 2024 - Present",
+    "points": [
+      "Developing and maintaining frontend applications with React.js and modern JavaScript.",
+      "Collaborating with cross-functional teams to design and implement scalable features.",
+      "Optimized UI components for better performance and responsiveness."
+    ]
+  },
+  {
+    "role": "Intern - Software Engineer",
+    "company": "Pried.in",
+    "date": "Oct 2023 - Jun 2024",
+    "points": [
+      "Contributed to the development of interactive components with React and Node.js.",
+      "Assisted in bug fixes, API integrations, and deployment support.",
+      "Gained hands-on experience in full-stack application development."
+    ]
+  },
+  {
+    "role": "Associate System Engineer - Trainee",
+    "company": "Tata Consultancy Services (TCS)",
+    "date": "Aug 2021 - Dec 2022",
+    "points": [
+      "Trained in full-stack technologies including JavaScript, SQL, and Django.",
+      "Supported project teams with backend development and database management."
+    ]
+  }
+]}
